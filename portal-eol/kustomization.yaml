@@ -6,4 +6,4 @@ kind: Kustomization
 images:
 - name: portal
   newName: ghcr.io/eol-uchile/portal-eol
-  newTag: adee1092951d04055aa736541e507ea4111596c4
+  newTag: eb0a4fcd91bfc5e5c77ea1038740a9a22192b2a0
