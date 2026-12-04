@@ -44,7 +44,7 @@ spec:
               memory: 400Mi
               cpu: 400m
         - name: emi-wordpress-nginx
-          image: nginx:stable-alpine
+          image: nginx:alpine
           imagePullPolicy: Always
           ports:
             - containerPort: 80
