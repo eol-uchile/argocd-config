@@ -19,7 +19,8 @@ spec:
     spec:
       containers:
         - name: nginx-s3-gateway
-          image: ghcr.io/nginx/nginx-s3-gateway/nginx-oss-s3-gateway:latest-20261118
+          image: ghcr.io/nginx/nginx-s3-gateway/nginx-oss-s3-gateway:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
           envFrom:
