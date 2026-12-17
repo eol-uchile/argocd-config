@@ -41,10 +41,14 @@ spec:
       sectionName: test-eol-uchile-cl-https
   rules:
     - backendRefs:
-        - name: test-host-svc
+        - name: s3
           namespace: test-eol
-          port: 80
+          port: 3902
       matches:
         - path:
             type: PathPrefix
             value: /
+      filters:
+        - type: URLRewrite
+          urlRewrite:
+            hostname: estgkdemo.s3.eol-ing.uchile.cl
