@@ -37,6 +37,8 @@ spec:
       kind: 'HorizontalPodAutoscaler'
     - group: ''
       kind: 'PersistentVolumeClaim'
+    - group: "discovery.k8s.io"
+      kind: "EndpointSlice"
     - group: 'monitoring.coreos.com'
       kind: Probe
     - group: 'gateway.networking.k8s.io'
